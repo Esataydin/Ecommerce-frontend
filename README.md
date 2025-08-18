@@ -1,4 +1,4 @@
-# 🛒 Nexus Cart Quest
+# 🛒 Ecommerce Fronted
 
 A modern, full-featured e-commerce platform built with React, TypeScript, and Tailwind CSS. This project features a responsive frontend with role-based authentication, product management, shopping cart functionality, and order processing.
 
@@ -95,8 +95,8 @@ src/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/nexus-cart-quest.git
-   cd nexus-cart-quest
+   git clone https://github.com/Esataydin/Ecommerce-frontend.git
+   cd Ecommerce-frontend
    ```
 
 2. **Install dependencies**
