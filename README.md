@@ -1,4 +1,4 @@
-# 🛒 Ecommerce Fronted
+# 🛒 Ecommerce Frontend
 
 A modern, full-featured e-commerce platform built with React, TypeScript, and Tailwind CSS. This project features a responsive frontend with role-based authentication, product management, shopping cart functionality, and order processing.
 
